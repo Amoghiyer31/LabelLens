@@ -1,0 +1,19 @@
+{
+    "seed": 42,
+    "sample_size": 10000,
+    "noise_rate": 0.2,
+    "noise_type": "symmetric",
+    "threshold": 0.2,
+    "folds": 5,
+    "categories": [
+        "World",
+        "Sports",
+        "Business",
+        "Sci/Tech"
+    ],
+    "demo_model": "Cleanlab Removal",
+    "numpy_version": "2.5.5",
+    "pandas_version": "2.2.3",
+    "sklearn_version": "1.6.1",
+    "cleanlab_version": "2.9.0"
+}

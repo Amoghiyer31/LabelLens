@@ -1,0 +1,3 @@
+Detector,Flagged,True Positive,False Positive,False Negative,True Negative,Precision,Recall,F1 Score
+Custom Detector,2172,1625,547,375,7453,0.748158379373849,0.8125,0.7790028763183126
+Cleanlab,2471,1717,754,283,7246,0.6948603804127883,0.8585,0.7680608365019012
